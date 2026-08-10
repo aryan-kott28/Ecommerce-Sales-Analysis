@@ -35,10 +35,8 @@ Source:https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
   * **Bar Charts:** Top 10 product categories by sales and revenue distribution by state.
 
 ---
-
 ## 📷 Dashboard Preview
-
-![E-Commerce Sales Dashboard Preview](<Retail Dashboard.png>)
+![E-Commerce Sales Dashboard](<Retail Dashboard.png>)
 
 ## 🔑 Key Metrics (KPIs)
 
