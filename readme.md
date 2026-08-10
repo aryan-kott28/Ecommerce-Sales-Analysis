@@ -38,7 +38,7 @@ Source:https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ## 📷 Dashboard Preview
 
-![E-Commerce Sales Dashboard Preview](Retail Dashboard.png)
+![E-Commerce Sales Dashboard Preview](<Retail Dashboard.png>)
 
 ## 🔑 Key Metrics (KPIs)
 
