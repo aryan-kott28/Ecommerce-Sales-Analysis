@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Sales Performance Dashboard
+# 🛒 E-Commerce Sales Analysis
 
 An interactive Power BI dashboard analyzing e-commerce sales performance, customer payment preferences, geographic concentration, and category-level revenue trends. Built using the Olist Brazilian E-Commerce Dataset.
 
@@ -36,7 +36,7 @@ Source:https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ---
 ## 📷 Dashboard Preview
-![E-Commerce Sales Dashboard](<Retail Dashboard.png>)
+![E-Commerce Sales Dashboard](Retail%20Dashboard.png)
 
 ## 🔑 Key Metrics (KPIs)
 
