@@ -83,4 +83,3 @@ GROUP BY payment_type
 
 ORDER BY total_amount DESC;
 
-</sql><current_tab id="0"/></tab_sql></sqlb_project>
