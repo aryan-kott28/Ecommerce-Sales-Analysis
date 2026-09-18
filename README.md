@@ -52,7 +52,7 @@ Source:https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 ## 💡 Business Insights
 
 ### 1. High-Performing Product Categories
-* **Top Drivers:** `health_beauty` (~$1.19M) and `watches_gifts` (~$1.17M) represent the largest revenue generators.
+* **Top Drivers:** `health_beauty` ($1.19M) and `watches_gifts` ($1.17M) represent the largest revenue generators.
 * **Mid-Tier Opportunity:** `sports_leisure` ($0.91M) and `bed_bath_table` ($0.90M) exhibit consistent demand, making them strong candidates for bundle promotion.
 
 ### 2. Geographic Revenue Concentration
