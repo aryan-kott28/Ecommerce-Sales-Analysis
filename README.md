@@ -14,7 +14,7 @@ This project provides an analytical framework to transform raw e-commerce operat
 
 * Excel
 * SQL
-* SQLiteś
+* SQLite
 * Power BI
 
 ---
